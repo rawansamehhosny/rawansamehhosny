@@ -1,6 +1,6 @@
 <!-- ===== HEADER ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rawan%20Sameh&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Node.js%20%26%20TypeScript&descAlignY=58&descSize=18&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rawan%20Sameh&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Node.js%20%C2%B7%20TypeScript&descAlignY=58&descSize=18&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -121,9 +121,6 @@ Python scrapers and data pipelines that collect and normalize marketplace data a
   <img src="https://streak-stats.demolab.com?user=rawansamehhosny&theme=tokyonight&hide_border=true&border_radius=12" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rawansamehhosny&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</p>
 
 ---
 
