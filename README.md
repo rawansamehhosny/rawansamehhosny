@@ -62,8 +62,10 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 🕌 Quran Academy Platform API — *client project (private)*
-Backend for a real online Quran academy: memorization centers with **Arabic-tolerant search**, landing-page CMS (services, pricing, showcase, testimonials), **media storage in GridFS**, and anonymous **click analytics** for an admin dashboard. Admin auth via shared secret with **constant-time comparison**, **Zod** validation, rate limiting, and **23 end-to-end smoke tests**.
+#### 📖 Quran Academy Platform API — *client project*
+Production backend powering a live online Quran academy: memorization centers with **Arabic-tolerant search**, landing-page CMS (services, pricing, showcase, testimonials), **media storage in GridFS**, and anonymous **click analytics** for an admin dashboard. Admin auth via shared secret with **constant-time comparison**, **Zod** validation, rate limiting, and **23 end-to-end smoke tests**.
+
+🔗 [Live site](https://mazeed-academy.com/) · code private
 
 `Node.js` `Express 5` `MongoDB` `GridFS` `Zod`
 
