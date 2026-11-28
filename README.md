@@ -1,12 +1,5 @@
-<!-- ===== HEADER ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rawan%20Sameh&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Node.js%20%C2%B7%20TypeScript&descAlignY=58&descSize=18&animation=fadeIn" />
-</p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+reliable+APIs+with+Node.js+%26+TypeScript;Queues%2C+caching+%26+background+jobs+with+Redis+%2B+BullMQ;Data+pipelines+%26+automation+in+Python;From+Genetic+Engineering+to+Backend+Systems+%F0%9F%A7%AC%E2%86%92%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
-  </a>
+  <img src="./dna.svg" alt="Rawan Sameh — Genetic Engineering to Backend Systems" width="100%" />
 </p>
 
 <p align="center">
@@ -19,20 +12,17 @@
 
 ### 👩‍💻 About Me
 
-```ts
-const rawan = {
-  role:       "Backend Developer — Data & Automation @ PlayerHub",
-  focus:      ["Backend Engineering", "API Design", "Databases", "System Architecture"],
-  stack:      ["Node.js", "TypeScript", "Express", "MongoDB", "Redis", "Python"],
-  background: "B.Sc. Biotechnology & Genetic Engineering — Ain Shams University",
-  learning:   ["PostgreSQL", "Docker", "NestJS", "Testing with Jest", "System design"],
-  openTo:     "Junior Backend / Software Engineering roles (remote · hybrid · on-site)",
-};
-```
+**Backend Developer — Data & Automation @ PlayerHub.** I build APIs, background jobs and data pipelines with Node.js, TypeScript and Python.
 
 - 🧬 Came to software from **genetic engineering** — I like systems where data flows cleanly and nothing breaks silently.
 - ⚙️ I build **REST APIs, auth flows, background workers and scrapers** that run reliably in production.
 - 🎓 Completed Route Academy's **Backend Development Diploma (Node.js track)**.
+
+---
+
+<p align="center">
+  <img src="./dataflow.svg" alt="How data moves in my systems: Client → Node API → Redis, MongoDB, BullMQ → Workers" width="100%" />
+</p>
 
 ---
 
@@ -127,5 +117,3 @@ Python scrapers and data pipelines that collect and normalize marketplace data a
 <p align="center">
   <i>"Make it work, make it right, make it fast."</i>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
