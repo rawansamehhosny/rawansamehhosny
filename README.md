@@ -62,12 +62,22 @@
 <tr>
 <td width="50%" valign="top">
 
+#### 🕌 Quran Academy Platform API — *client project (private)*
+Backend for a real online Quran academy: memorization centers with **Arabic-tolerant search**, landing-page CMS (services, pricing, showcase, testimonials), **media storage in GridFS**, and anonymous **click analytics** for an admin dashboard. Admin auth via shared secret with **constant-time comparison**, **Zod** validation, rate limiting, and **23 end-to-end smoke tests**.
+
+`Node.js` `Express 5` `MongoDB` `GridFS` `Zod`
+
+</td>
+<td width="50%" valign="top">
+
 #### 💬 [Sarahah App — Anonymous Messaging API](https://github.com/rawansamehhosny/sarahah_app)
 Production-style REST API with **JWT + Google OAuth**, **bcrypt**, **Joi** validation, avatar uploads, and **Redis-backed rate limiting**. Emails are sent by a separate **BullMQ worker** so requests never block.
 
 `Node.js` `Express 5` `MongoDB` `Redis` `BullMQ`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 📡 [IoT Real-Time Monitoring Dashboard](https://github.com/rawansamehhosny/IoT-trial-project)
@@ -76,8 +86,6 @@ End-to-end IoT flow: sensor data hits an Express server and is **broadcast live 
 `Node.js` `Express` `Socket.IO`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### 🖨️ [3D Printing Lab Portfolio](https://github.com/rawansamehhosny/3d-printing-lab-portfolio)
@@ -87,7 +95,9 @@ Full project with a TypeScript backend, deployed on Vercel.
 `TypeScript` `Node.js` `Vercel`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="100%" valign="top" colspan="2">
 
 #### 🕷️ Data & Automation (private)
 Python scrapers and data pipelines that collect and normalize marketplace data at scale — built as part of my work in data & automation.
