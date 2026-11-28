@@ -91,10 +91,10 @@ End-to-end IoT flow: sensor data hits an Express server and is **broadcast live 
 <td width="50%" valign="top">
 
 #### 🖨️ [3D Printing Lab Portfolio](https://github.com/rawansamehhosny/3d-printing-lab-portfolio)
-Full project with a TypeScript backend, deployed on Vercel.
+Gallery site with a **secure admin area**: cookie-based login, model uploads to **Cloudinary / Supabase**, and management backed by **MongoDB**. Built with **Hono + TypeScript**, Dockerized and deployed on Vercel.
 🔗 [Live demo](https://3d-printing-lab-portfolio.vercel.app)
 
-`TypeScript` `Node.js` `Vercel`
+`TypeScript` `Hono` `MongoDB` `Cloudinary` `Docker`
 
 </td>
 </tr>
