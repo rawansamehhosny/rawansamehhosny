@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44">
+<defs>
+ <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#60a5fa"/>
+  <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+ <filter id="g" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="1.6" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1.5" y="1.5" width="147" height="41" rx="11" fill="#0b1220" stroke="url(#b)" stroke-width="1.5"/>
+<g filter="url(#g)"><rect x="17" y="14" width="22" height="16" rx="3" fill="none" stroke="#34d399" stroke-width="1.8"/><path d="M18 16l10 7.5L38 16" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="round"/></g>
+<text x="52" y="27.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e2e8f0">Email me</text>
+</svg>

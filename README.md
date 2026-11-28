@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rawan-sameh-hosny/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:rawansamehhosny1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=rawansamehhosny&style=for-the-badge&color=0e75b6&label=Profile+Views" />
+  <a href="https://www.linkedin.com/in/rawan-sameh-hosny/"><img src="./btn-linkedin.svg" alt="LinkedIn" height="44" /></a>
+  &nbsp;
+  <a href="mailto:rawansamehhosny1@gmail.com"><img src="./btn-email.svg" alt="Email" height="44" /></a>
 </p>
 
 ---
@@ -103,12 +103,12 @@ Python scrapers and data pipelines that collect and normalize marketplace data a
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rawansamehhosny&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rawansamehhosny&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rawansamehhosny&show_icons=true&count_private=true&include_all_commits=true&bg_color=0b1220&title_color=34d399&icon_color=60a5fa&text_color=cbd5e1&ring_color=34d399&hide_border=true&border_radius=12" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rawansamehhosny&layout=compact&bg_color=0b1220&title_color=34d399&icon_color=60a5fa&text_color=cbd5e1&ring_color=34d399&hide_border=true&border_radius=12" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rawansamehhosny&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img src="https://streak-stats.demolab.com?user=rawansamehhosny&background=0b1220&ring=34d399&fire=60a5fa&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=34d399&sideLabels=60a5fa&dates=94a3b8&stroke=1e293b&hide_border=true&border_radius=12" />
 </p>
 
 
@@ -116,4 +116,8 @@ Python scrapers and data pipelines that collect and normalize marketplace data a
 
 <p align="center">
   <i>"Make it work, make it right, make it fast."</i>
+</p>
+
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rawansamehhosny.profile&left_color=%230b1220&right_color=%2334d399&left_text=profile%20views" alt="profile views" />
 </p>
