@@ -75,6 +75,8 @@ Production backend powering a live online Quran academy: memorization centers wi
 #### 💬 [Sarahah App — Anonymous Messaging API](https://github.com/rawansamehhosny/sarahah_app)
 Production-style REST API with **JWT + Google OAuth**, **bcrypt**, **Joi** validation, avatar uploads, and **Redis-backed rate limiting**. Emails are sent by a separate **BullMQ worker** so requests never block.
 
+🚀 [Live API docs](https://sarahah-api.onrender.com/docs)
+
 `Node.js` `Express 5` `MongoDB` `Redis` `BullMQ`
 
 </td>
