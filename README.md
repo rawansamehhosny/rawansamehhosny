@@ -117,7 +117,7 @@ Python scrapers and data pipelines that collect and normalize marketplace data a
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rawansamehhosny&show_icons=true&count_private=true&include_all_commits=true&bg_color=0b1220&title_color=34d399&icon_color=60a5fa&text_color=cbd5e1&ring_color=34d399&hide_border=true&border_radius=12" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rawansamehhosny&show_icons=true&count_private=true&bg_color=0b1220&title_color=34d399&icon_color=60a5fa&text_color=cbd5e1&ring_color=34d399&hide_border=true&border_radius=12" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rawansamehhosny&layout=compact&bg_color=0b1220&title_color=34d399&icon_color=60a5fa&text_color=cbd5e1&ring_color=34d399&hide_border=true&border_radius=12" />
 </p>
 
